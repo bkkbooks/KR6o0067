@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6o0067/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 菩提行經
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T32/T32n1662.xml
+    old_id: T32n1662
+hash: sha256:d994eff11ba1d65061f8651bd59b06321f4f81c9fbbe74ef4a2b26844d426e67

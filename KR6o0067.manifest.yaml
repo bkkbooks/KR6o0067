@@ -1,0 +1,173 @@
+canonical_identifier: bkk:krp/KR6o0067/v1
+canonical_location: https://kanripo.org/bkk/KR6o0067/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 菩提行經
+  identifiers:
+    alt_id:
+    - T32n1662
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T32/T32n1662.xml
+    old_id: T32n1662
+  edition:
+    short: bkk
+editions:
+- short: 明
+  label: 明
+  source_xml_id: wit1
+- short: 宋
+  label: 宋
+  source_xml_id: wit2
+- short: 元
+  label: 元
+  source_xml_id: wit3
+- short: 宮
+  label: 宮
+  source_xml_id: wit4
+- short: 大
+  label: 大
+  source_xml_id: wit.orig
+- short: 麗-CB
+  label: 麗-CB
+  source_xml_id: wit5
+- short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6o0067_000.yaml, hash: 'sha256:d994eff11ba1d65061f8651bd59b06321f4f81c9fbbe74ef4a2b26844d426e67'}
+  - {seq: 1, filename: KR6o0067_001.yaml, hash: 'sha256:e73d3f9ea072416c64c7f42aa4c6e0559369ca3f598148d1cf7b1726073ba1b0'}
+  - {seq: 2, filename: KR6o0067_002.yaml, hash: 'sha256:de2a57d170b329fc1cc6f39770cd9b2153faae313ca982cd6701d6e4817e1cf8'}
+  - {seq: 3, filename: KR6o0067_003.yaml, hash: 'sha256:7a1ceb56ff022a1efd6c7b66aed5b6e88d049cd6c7a36531f5fa61f9ed0b0c96'}
+  - {seq: 4, filename: KR6o0067_004.yaml, hash: 'sha256:352a14f99bb974bb117e14043c44d190fd38c61a3fd77ef0a41b3ab67bbcefca'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6o0067_001.markers.yaml, hash: 'sha256:7e7ac18b32a3b33c2604b182e7e684204fd407a72bb825bfd8c761b627635098'}
+  - {seq: 2, role: markers, filename: assets/KR6o0067_002.markers.yaml, hash: 'sha256:c5fe15d984259fcb2d201192bdc21d872f77ad841aa788feafb7b11f9d87a436'}
+  - {seq: 3, role: markers, filename: assets/KR6o0067_003.markers.yaml, hash: 'sha256:79aecfdb1775bad25e7ad7fcfc13df41db7fb75809a113f9be6a1774ff5d7976'}
+  - {seq: 4, role: markers, filename: assets/KR6o0067_004.markers.yaml, hash: 'sha256:76e52292d23d9a00390a0e5593a696fa8e9d2c36a263476929baf93ce73e07e5'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6o0067_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 3394
+  label: 菩提行經卷第一
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6o0067_T_001-mulu-1
+    span:
+    - body
+    - 37
+    - 37
+  label: 1 讚菩提心品
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6o0067_T_001-mulu-2
+    span:
+    - body
+    - 888
+    - 888
+  label: 2 菩提心施供養品
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6o0067_T_001-mulu-3
+    span:
+    - body
+    - 1265
+    - 1265
+  label: 3 護戒品
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6o0067_T_002-juan-start
+    span:
+    - body
+    - 0
+    - 4369
+  label: 菩提行經卷第二
+  type: juan
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6o0067_T_002-mulu-1
+    span:
+    - body
+    - 37
+    - 37
+  label: 4 菩提心忍辱波羅蜜多品
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6o0067_T_002-mulu-2
+    span:
+    - body
+    - 2773
+    - 2773
+  label: 5 菩提心精進波羅蜜多品
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6o0067_T_003-juan-start
+    span:
+    - body
+    - 0
+    - 3711
+  label: 菩提行經卷第三
+  type: juan
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6o0067_T_003-mulu-1
+    span:
+    - body
+    - 37
+    - 37
+  label: 6 菩提心靜慮般若波羅蜜多品
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6o0067_T_004-juan-start
+    span:
+    - body
+    - 0
+    - 4604
+  label: 菩提行經卷第四
+  type: juan
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6o0067_T_004-mulu-1
+    span:
+    - body
+    - 37
+    - 37
+  label: 7 菩提心般若波羅蜜多品
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6o0067_T_004-mulu-2
+    span:
+    - body
+    - 3359
+    - 3359
+  label: 8 菩提心迴向品
+  type: mulu
+  level: 1
+hash: sha256:14fc5c7056def75ea7a96bd3acc8d39c6514c560605a3bcf0d6e1a5991d419df
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
